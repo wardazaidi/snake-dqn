@@ -1,0 +1,46 @@
+{
+  "random": {
+    "n": 100,
+    "mean_score": 0.12,
+    "std_score": 0.3561863092100634,
+    "median_score": 0.0,
+    "max_score": 2.0,
+    "mean_steps": 20.55,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "greedy": {
+    "n": 100,
+    "mean_score": 18.65,
+    "std_score": 6.572632269456046,
+    "median_score": 18.0,
+    "max_score": 37.0,
+    "mean_steps": 147.84,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_basic": {
+    "n": 100,
+    "mean_score": 18.28,
+    "std_score": 6.651619382078351,
+    "median_score": 18.0,
+    "max_score": 36.0,
+    "mean_steps": 147.17,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_rich": {
+    "n": 100,
+    "mean_score": 18.78,
+    "std_score": 5.502212594433574,
+    "median_score": 18.5,
+    "max_score": 31.0,
+    "mean_steps": 151.61,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  }
+}

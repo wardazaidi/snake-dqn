@@ -1,0 +1,222 @@
+{
+  "dqn_basic_seed_11": {
+    "n": 100,
+    "mean_score": 16.74,
+    "std_score": 6.032939883370597,
+    "median_score": 16.0,
+    "max_score": 33.0,
+    "mean_steps": 136.19,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_rich_seed_11": {
+    "n": 100,
+    "mean_score": 19.59,
+    "std_score": 7.036836697484936,
+    "median_score": 19.0,
+    "max_score": 40.0,
+    "mean_steps": 154.98,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "random_seed_11": {
+    "n": 100,
+    "mean_score": 0.23,
+    "std_score": 0.48938221207451904,
+    "median_score": 0.0,
+    "max_score": 2.0,
+    "mean_steps": 21.57,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "greedy_seed_11": {
+    "n": 100,
+    "mean_score": 19.12,
+    "std_score": 7.1862382511311305,
+    "median_score": 18.0,
+    "max_score": 42.0,
+    "mean_steps": 157.7,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_basic_seed_22": {
+    "n": 100,
+    "mean_score": 18.76,
+    "std_score": 6.628862510402382,
+    "median_score": 18.0,
+    "max_score": 35.0,
+    "mean_steps": 150.33,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_rich_seed_22": {
+    "n": 100,
+    "mean_score": 20.69,
+    "std_score": 6.660140745320232,
+    "median_score": 19.0,
+    "max_score": 39.0,
+    "mean_steps": 168.81,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "random_seed_22": {
+    "n": 100,
+    "mean_score": 0.15,
+    "std_score": 0.38599209705627263,
+    "median_score": 0.0,
+    "max_score": 2.0,
+    "mean_steps": 17.9,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "greedy_seed_22": {
+    "n": 100,
+    "mean_score": 18.99,
+    "std_score": 7.083192511969172,
+    "median_score": 18.0,
+    "max_score": 42.0,
+    "mean_steps": 155.57,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_basic_seed_33": {
+    "n": 100,
+    "mean_score": 20.34,
+    "std_score": 7.092776236952266,
+    "median_score": 20.0,
+    "max_score": 36.0,
+    "mean_steps": 161.1,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_rich_seed_33": {
+    "n": 100,
+    "mean_score": 19.53,
+    "std_score": 6.012537406171047,
+    "median_score": 19.0,
+    "max_score": 37.0,
+    "mean_steps": 158.01,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "random_seed_33": {
+    "n": 100,
+    "mean_score": 0.11,
+    "std_score": 0.3144660377352202,
+    "median_score": 0.0,
+    "max_score": 1.0,
+    "mean_steps": 18.24,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "greedy_seed_33": {
+    "n": 100,
+    "mean_score": 18.93,
+    "std_score": 7.362551984004712,
+    "median_score": 18.0,
+    "max_score": 42.0,
+    "mean_steps": 154.37,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_basic_seed_44": {
+    "n": 100,
+    "mean_score": 17.88,
+    "std_score": 6.329791673211893,
+    "median_score": 17.0,
+    "max_score": 35.0,
+    "mean_steps": 140.45,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_rich_seed_44": {
+    "n": 100,
+    "mean_score": 17.81,
+    "std_score": 5.441507144165116,
+    "median_score": 17.0,
+    "max_score": 32.0,
+    "mean_steps": 141.41,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "random_seed_44": {
+    "n": 100,
+    "mean_score": 0.15,
+    "std_score": 0.38599209705627263,
+    "median_score": 0.0,
+    "max_score": 2.0,
+    "mean_steps": 18.87,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "greedy_seed_44": {
+    "n": 100,
+    "mean_score": 17.88,
+    "std_score": 6.812466291270508,
+    "median_score": 17.0,
+    "max_score": 42.0,
+    "mean_steps": 143.19,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_basic_seed_55": {
+    "n": 100,
+    "mean_score": 20.24,
+    "std_score": 6.113604633615231,
+    "median_score": 20.0,
+    "max_score": 33.0,
+    "mean_steps": 171.2,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "dqn_rich_seed_55": {
+    "n": 100,
+    "mean_score": 17.39,
+    "std_score": 5.8721995259636115,
+    "median_score": 18.0,
+    "max_score": 35.0,
+    "mean_steps": 138.44,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "random_seed_55": {
+    "n": 100,
+    "mean_score": 0.14,
+    "std_score": 0.37658754867650873,
+    "median_score": 0.0,
+    "max_score": 2.0,
+    "mean_steps": 21.13,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  },
+  "greedy_seed_55": {
+    "n": 100,
+    "mean_score": 17.61,
+    "std_score": 6.260175555030225,
+    "median_score": 17.0,
+    "max_score": 36.0,
+    "mean_steps": 142.15,
+    "starve_rate": 0.0,
+    "collision_rate": 1.0,
+    "win_rate": 0.0
+  }
+}
